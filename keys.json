@@ -1,1 +1,11 @@
-{"version":1,"updated":"2026-12-18T14:46:54Z","keys":[]}
+{
+    "version":  1,
+    "updated":  "2026-12-18T15:04:57Z",
+    "keys":  [
+                 {
+                     "hash":  "8ba092722edbf096aeae7caca6ffc5f272837865288b5c7dfdef35b5b3c1b28e",
+                     "expires":  "2027-01-17",
+                     "active":  true
+                 }
+             ]
+}
